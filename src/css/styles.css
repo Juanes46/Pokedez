@@ -16,3 +16,87 @@
 .type.ghost { background: #313d70; }
 .type.dark { background: #222222; }
 .type.dragon { background: #3f23bb; }
+
+
+:root{
+    
+    --white: #FFFFFF;
+    --very-legh-pink: #C7C7C7;
+    --red: #ef5350;
+    --text-color: #040404;
+
+
+}
+
+
+
+body{
+    margin: 0;
+    font-family:sans-serif;
+    background-color: var(--very-legh-pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+#pokemon-img {
+    width: 400px;     
+    border-radius: 200px; 
+    border: 5px solid;
+    border-color: #95b8e7;
+}
+
+#pokemon-id{
+    color: var(--very-legh-pink);
+}
+
+.card{
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+
+}
+
+.card:hover{
+    transform: scale(1.01);
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.type {
+    
+    padding: 8px ;
+    border-radius: 20px;
+    font-weight: bold;
+    
+}
+
+
+button{
+    padding: 8px 25px;
+    border: none;
+    border-radius: 8px;
+    color: #040404;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover{
+    background-color: #95b8e7;
+    transform: scale(1.05);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
