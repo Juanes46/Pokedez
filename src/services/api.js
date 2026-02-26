@@ -12,13 +12,32 @@ export async function fetchPokemon(id) {
         //Extraer los tipos
         const types = data.types.map(t => t.type.name);
 
+          //Extraer las habilidades 
+        const abilities = data.abilities.map(a => a.ability.name);
+
+         //Extraer las estadísticas
+        const stats = data.stats.map(s => ({
+            stat: s.stat.name,
+            base:s.base_stat
+        }));
+
+        //Extraer Fuerza
+        const height = data.height;
+        const weight = data.weight;
+
         //Crear instancia de Pokemon
         return new Pokemon(
             data.id,
             data.name,
             types,
-            data.sprites.other["official-artwork"].front_default
+            data.sprites.other["official-artwork"].front_default,
+            height,
+            weight,
+            abilities,
+            stats
         );
+
+      
     } catch (error) {
         console.error(error);
         return null;
